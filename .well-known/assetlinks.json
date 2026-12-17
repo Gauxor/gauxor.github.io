@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.gauxor.tusalon",
+    "sha256_cert_fingerprints": ["95:64:4E:81:20:AB:7E:8A:F7:CD:51:9C:83:66:3B:DE:69:A9:5D:FC:F5:D3:CD:F8:C2:41:58:88:09:16:5D:99"]
+  }
+}]
